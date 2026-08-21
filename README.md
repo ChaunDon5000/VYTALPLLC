@@ -2,7 +2,7 @@
 
 Proposed licensed clinical entity documentation and counsel-controlled professional-governance specifications.
 
-**Umbrella:** [VYTAL Enterprise](https://github.com/ChaunDon5000/VYTALEnterprise)
+**Umbrella:** [VYTAL Enterprise](https://github.com/VYTALHouse/VYTALEnterprise)
 **Stage:** Counsel review required
 **Brand platform:** Change Your State.
 
@@ -35,10 +35,10 @@ tests/      Contract, integration and quality tests
 
 ## Related repositories
 
-- [VYTALEnterprise](https://github.com/ChaunDon5000/VYTALEnterprise)
-- [VYTALMSO](https://github.com/ChaunDon5000/VYTALMSO)
-- [VYTALHouse](https://github.com/ChaunDon5000/VYTALHouse)
-- [FCGHoldings](https://github.com/ChaunDon5000/FCGHoldings)
+- [VYTALEnterprise](https://github.com/VYTALHouse/VYTALEnterprise)
+- [VYTALMSO](https://github.com/VYTALHouse/VYTALMSO)
+- [VYTALHouse](https://github.com/VYTALHouse/VYTALHouse)
+- [FCGHoldings](https://github.com/VYTALHouse/FCGHoldings)
 
 ## Public-repository guardrails
 
